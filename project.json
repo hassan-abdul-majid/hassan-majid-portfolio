@@ -1,0 +1,29 @@
+{
+  "overview": "A premium, futuristic 3D animated personal portfolio for Hassan Majid — a Frontend Developer. Features glassmorphism design, multi-language support (EN/ZH/AR/UR/TR with RTL), dark/light mode, color theme switcher, AOS scroll animations, and 3D interactive effects.",
+  "features": [
+    "Dark/light mode with localStorage persistence",
+    "Color theme switcher (Neon Blue, Green, Purple, Orange)",
+    "Multi-language support (English, Chinese, Arabic, Urdu, Turkish) with RTL",
+    "Hero section with animated intro",
+    "Skills showcase with visual indicators",
+    "Project cards with 3D tilt effect",
+    "Experience/Services section",
+    "Testimonials",
+    "Contact form with social links",
+    "Smooth scroll + AOS animations",
+    "Mobile-first responsive design",
+    "Download Resume button"
+  ],
+  "category": "portfolio",
+  "tags": [
+    "portfolio",
+    "frontend",
+    "3d-animations",
+    "dark-theme",
+    "multilingual",
+    "glassmorphism",
+    "react",
+    "tailwind"
+  ],
+  "last_updated": "2026-04-21T05:41:51.045Z"
+}
